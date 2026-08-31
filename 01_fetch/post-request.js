@@ -1,9 +1,9 @@
 const form = document.querySelector("#decision-form");
-console.log("yomikomi開始しまう");
+
 form.addEventListener("submit", handleSubmit);
 
 async function handleSubmit(e) {
-  console.log("フェッチ開始しまう");
+  console.log("フェッチ開始します");
   e.preventDefault();
 
   const goal = document.querySelector("#goal").value;
@@ -24,3 +24,23 @@ async function handleSubmit(e) {
 
   console.log(data);
 }
+
+//このコードでは、以下を実装
+// フォーム
+//  ↓
+// fetch
+//  ↓
+// POST
+//  ↓
+// APIが受け取る
+//  ↓
+// JSON
+
+//先に進めるには。。。。
+// API
+//  ↓
+// Prisma
+//  ↓
+// SQL
+//  ↓
+// PostgreSQL
